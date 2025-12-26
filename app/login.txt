@@ -1,1 +1,6 @@
+d2c7546f97711bee1c96be50fb7e7a5e210f0c2e
 conflict from develop
+login feature
+validation
+logging
+feat: add login feature skeleton
